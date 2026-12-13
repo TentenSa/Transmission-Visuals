@@ -11,6 +11,8 @@ Each page is one HTML file that runs offline in any browser.
 ## Pages
 
 ### 1. TCU: Transmission Control (`tcu-sim/`)
+![TCU page: 8-speed automatic with sense, decide and actuate panels](screenshots/tcu-sim.jpg)
+
 An 8-speed planetary automatic through a 54 s drive: launch, cruise, kickdown, brake to a stop.
 - **Sense:** pedal and engine speed over CAN; turbine speed, output speed and oil temperature sensors
 - **Decide:** live shift map with upshift and downshift lines and the hysteresis between them
@@ -18,12 +20,16 @@ An 8-speed planetary automatic through a 54 s drive: launch, cruise, kickdown, b
 - Take over with the pedal and brake sliders and drive it yourself
 
 ### 2. Four Ways to Change Ratio (`tx-types/`)
+![Four ways page: AT, CVT, AMT and DCT compared](screenshots/tx-types.jpg)
+
 One car, one pedal, one 14 s launch through an AT, a CVT, an AMT and a DCT.
 - What the TCU senses and drives in each type, and the hard part of each
 - Push at the wheels and engine speed for all four, side by side
 - Clutch-to-clutch handover, belt and pulleys, the AMT torque gap and the DCT clutch crossover, in 3D
 
 ### 3. AMT: Automated Manual (`amt-sim/`)
+![AMT page: cutaway with clutch actuator and shift motors](screenshots/amt-sim.jpg)
+
 A cutaway of an automated manual transaxle, modelled on a published cutaway drawing, through a 14 s launch with three upshifts.
 - Seven numbered parts: clutch, concentric slave cylinder, clutch actuator with the TCU inside, master-cylinder piston, shift shaft and finger, engage motor, select motor
 - Every shift runs the same five steps: open the clutch, sleeve out, select the gate, engage, close the clutch
